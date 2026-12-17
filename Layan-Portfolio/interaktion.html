@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Layan Naif – Bewerbungsportfolio Media Engineering, Design, Programmierung und Interaktion."
+    />
+    <title>Interaktion · Layan Naif</title>
+    <link rel="icon" type="image/webp" href="assets/monogram.webp" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell">
+        <div class="header-inner">
+          <a
+            class="brand"
+            href="index.html"
+            aria-label="Layan Naif – Startseite"
+            ><img class="brand-img" src="assets/monogram.webp" alt="" /><span
+              class="brand-label"
+              >Layan.</span
+            ></a
+          ><button
+            type="button"
+            class="menu-toggle"
+            aria-label="Menü öffnen"
+            aria-expanded="false"
+            aria-controls="navigation"
+          >
+            ☰
+          </button>
+          <nav class="nav" id="navigation" aria-label="Hauptnavigation">
+            <a href="index.html#projekte">Projekte</a
+            ><a href="index.html#profil">Über mich</a
+            ><a href="index.html#weg">Werdegang</a
+            ><a class="nav-contact" href="index.html#kontakt">Kontakt</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main class="shell">
+      <section class="detail-hero">
+        <a class="back" href="index.html#projekte">‹ Alle Projekte</a>
+        <p class="eyebrow">Studienprojekt · Python · Handtracking</p>
+        <h1>Inter<em>aktion.</em></h1>
+        <p class="lede">
+          ZoomBoom ist unser interaktives Rennspiel. Es kombiniert
+          kamerabasierte Gestenerkennung, Spielmechanik und Multiplayer-Technik.
+        </p>
+      </section>
+      <section class="content-section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Teamprojekt</p>
+            <h2>Zoom<em>Boom.</em></h2>
+          </div>
+          <a
+            class="button"
+            href="https://github.com/naiflayan273/ZoomBoom"
+            target="_blank"
+            rel="noopener"
+            >Originalprojekt auf GitHub</a
+          >
+        </div>
+        <p>
+          Die Spielidee verbindet Bewegung und digitale Steuerung. Mit der
+          Kamera und MediaPipe werden Handbewegungen erfasst; OpenCV verarbeitet
+          die Kamerabilder. Im Multiplayer synchronisieren Client und Server die
+          Spielzustände.
+        </p>
+        <figure class="media-showcase media-game">
+          <video
+            class="project-video video-game"
+            autoplay muted loop controls playsinline preload="auto"
+            poster="assets/arbeiten/zoomboom-preview.webp"
+            aria-label="Video unseres Semesterprojekts ZoomBoom"
+          >
+            <source src="assets/arbeiten/zoomboom-demo.mp4" type="video/mp4" />
+            Dein Browser unterstützt die Videowiedergabe nicht.
+            <a href="assets/arbeiten/zoomboom-demo.mp4">Video öffnen</a>.
+          </video>
+          <figcaption class="media-caption">
+            <strong>ZoomBoom in Aktion.</strong>
+            <span>Ein Einblick in unser Semesterprojekt mit echter Gestensteuerung und dem Spielablauf.</span>
+          </figcaption>
+        </figure>
+        <div class="details-grid">
+          <article class="info-card">
+            <h3>Handtracking</h3>
+            <p>
+              Kamerabasierte Gestenerkennung für eine alternative
+              Spielsteuerung.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Spielmechanik</h3>
+            <p>
+              Rennspiel, Spielzustände und Nutzerfeedback mit Python und Pygame.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Multiplayer</h3>
+            <p>Client-Server-Netzwerkkommunikation für mehrere Spieler.</p>
+          </article>
+        </div>
+        <div class="chips">
+          <span class="chip">Python</span><span class="chip">Pygame</span
+          ><span class="chip">OpenCV</span><span class="chip">MediaPipe</span
+          ><span class="chip">Client-Server</span><span class="chip">Git</span>
+        </div>
+      </section>
+      <section class="content-section">
+        <p class="eyebrow">Interaktive Portfolio-Demo</p>
+        <h2>Eine kleine <em>Runde?</em></h2>
+        <p>
+          Teste hier einen vereinfachten, neu erstellten Rennspiel-Prototyp im
+          Browser. Das ist nicht das Original-ZoomBoom-Spiel und verwendet keine
+          Kamera oder Multiplayer-Verbindung.
+        </p>
+        <div class="demo-panel game-layout">
+          <div>
+            <div class="canvas-wrap">
+              <canvas
+                id="race"
+                class="race-canvas"
+                width="640"
+                height="400"
+                aria-label="Rennspiel: steuere das rosa Auto und weiche Hindernissen aus"
+              ></canvas>
+            </div>
+            <div class="game-controls">
+              <button class="button secondary" id="left">Links</button
+              ><button class="button secondary" id="right">Rechts</button>
+            </div>
+          </div>
+          <div class="game-info">
+            <h3>Pink Circuit</h3>
+            <p>
+              Wechsle die Spur mit den Pfeiltasten oder den Buttons. Weiche den
+              anderen Autos aus.
+            </p>
+            <div class="game-stats">
+              <div class="stat">Punkte<strong id="score">0</strong></div>
+              <div class="stat">Bestwert<strong id="highscore">0</strong></div>
+            </div>
+            <button class="button" id="race-start">Rennen starten</button>
+            <p class="status" id="race-status" role="status">
+              Bereit zum Start!
+            </p>
+            <p class="fineprint">
+              Neuer Browser-Prototyp in JavaScript, inspiriert von der
+              Rennspiel-Idee des Studienprojekts.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="kontakt" class="section">
+        <div class="contact-panel">
+          <div>
+            <p class="eyebrow">Praktikum ab März 2027</p>
+            <h2>Let's create <em>together.</em></h2>
+            <p>
+              Ich freue mich auf spannende Aufgaben, neue Perspektiven und die
+              Möglichkeit, Teil Ihres Teams zu werden.
+            </p>
+          </div>
+          <div class="actions">
+            <a class="button" href="mailto:layannayef@hotmail.com"
+              >E-Mail schreiben</a
+            ><a
+              class="button secondary"
+              href="https://github.com/naiflayan273"
+              target="_blank"
+              rel="noopener"
+              >GitHub ansehen</a
+            >
+          </div>
+        </div>
+      </section>
+      <footer class="site-footer">
+        <span>© 2026 Layan Naif · Media Engineering · Nürnberg</span
+        ><a href="index.html#projekte">Alle Projekte</a>
+      </footer>
+    </main>
+    <script src="main.js"></script>
+    <script src="interaktion.js"></script>
+  </body>
+</html>

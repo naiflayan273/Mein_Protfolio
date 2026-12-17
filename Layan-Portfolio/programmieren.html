@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Layan Naif – Bewerbungsportfolio Media Engineering, Design, Programmierung und Interaktion."
+    />
+    <title>Programmieren · Layan Naif</title>
+    <link rel="icon" type="image/webp" href="assets/monogram.webp" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="assets/vendor/brython.js"></script>
+    <script src="assets/vendor/brython_stdlib.js"></script>
+  </head>
+  <body onload="brython({debug:0})">
+    <header class="site-header">
+      <div class="shell">
+        <div class="header-inner">
+          <a
+            class="brand"
+            href="index.html"
+            aria-label="Layan Naif – Startseite"
+            ><img class="brand-img" src="assets/monogram.webp" alt="" /><span
+              class="brand-label"
+              >Layan.</span
+            ></a
+          ><button
+            type="button"
+            class="menu-toggle"
+            aria-label="Menü öffnen"
+            aria-expanded="false"
+            aria-controls="navigation"
+          >
+            ☰
+          </button>
+          <nav class="nav" id="navigation" aria-label="Hauptnavigation">
+            <a href="index.html#projekte">Projekte</a
+            ><a href="index.html#profil">Über mich</a
+            ><a href="index.html#weg">Werdegang</a
+            ><a class="nav-contact" href="index.html#kontakt">Kontakt</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main class="shell">
+      <section class="detail-hero">
+        <a class="back" href="index.html#projekte">‹ Alle Projekte</a>
+        <p class="eyebrow">Python · C++ · Kreative Algorithmen</p>
+        <h1>Program<em>mieren.</em></h1>
+        <p class="lede">
+          Programmierung bedeutet für mich, Ideen durch Logik zum Leben zu
+          erwecken. In diesem Bereich kannst du einen Algorithmus selbst
+          verändern und ausführen.
+        </p>
+      </section>
+      <section class="content-section">
+        <p class="eyebrow">Neue interaktive Portfolio-Übung · Python</p>
+        <h2>Bloom <em>Lab.</em></h2>
+        <p>
+          Ein generativer Blumengarten. Ein Python-Algorithmus erzeugt zufällige
+          Positionen, Größen, Farben und Blütenblätter. Passe Anzahl, Farbwelt
+          und Seed an – oder ändere den Python-Code direkt.
+        </p>
+        <div class="demo-panel">
+          <div class="demo-toolbar">
+            <label for="flower-count">Blumen</label
+            ><input
+              id="flower-count"
+              type="number"
+              min="1"
+              max="40"
+              value="15"
+            /><label for="flower-seed">Seed</label
+            ><input
+              id="flower-seed"
+              type="number"
+              min="0"
+              max="99999"
+              value="42"
+            /><label for="flower-palette">Farbwelt</label
+            ><select id="flower-palette">
+              <option value="rose">Rosé</option>
+              <option value="lavender">Lavendel</option>
+              <option value="peach">Peach</option>
+            </select>
+          </div>
+          <div class="demo-grid">
+            <div>
+              <label class="code-label" for="python-editor">Python-Code</label
+              ><textarea
+                class="code-area"
+                id="python-editor"
+                rows="15"
+                spellcheck="false"
+              >
+import random
+
+def garden(count, seed, palette):
+    random.seed(seed)
+    flowers = []
+    for i in range(count):
+        flowers.append({
+            &quot;x&quot;: random.randint(7, 93),
+            &quot;y&quot;: random.randint(20, 72),
+            &quot;size&quot;: random.randint(13, 30),
+            &quot;petals&quot;: random.randint(5, 9),
+            &quot;color&quot;: random.choice(palette)
+        })
+    return flowers
+
+result = garden(count, seed, palette)</textarea
+              >
+              <div class="actions">
+                <button id="python-run" type="button" class="button">
+                  Python ausführen</button
+                ><button
+                  id="python-reset"
+                  type="button"
+                  class="button secondary"
+                >
+                  Code zurücksetzen
+                </button>
+              </div>
+              <p id="python-status" class="status" role="status">
+                Python wird initialisiert …
+              </p>
+            </div>
+            <div>
+              <div class="canvas-wrap">
+                <canvas
+                  id="garden"
+                  class="flower-canvas"
+                  width="640"
+                  height="480"
+                  aria-label="Visualisierung der in Python erzeugten Blumen"
+                ></canvas>
+              </div>
+              <p class="fineprint">
+                Die hier erzeugten Python-Daten werden mit JavaScript auf Canvas
+                gezeichnet. Der Seed sorgt bei gleicher Eingabe für
+                reproduzierbare Ergebnisse. Der Code läuft lokal mit Brython.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="content-section">
+        <p class="eyebrow">Weitere technische Studienprojekte</p>
+        <h2>Meine <em>Programmierpraxis.</em></h2>
+        <div class="details-grid">
+          <article class="info-card">
+            <h3>3D-Visualisierung · Python</h3>
+            <p>
+              Rotation und perspektivische Projektion dreidimensionaler Objekte.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Spieleentwicklung · C++</h3>
+            <p>Interaktives Spiellevel im Team mit Raylib, CMake und Git.</p>
+          </article>
+          <article class="info-card">
+            <h3>Multiplayer · Python</h3>
+            <p>
+              Client-Server-Anwendung mit synchronisierten Spielerpositionen.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="kontakt" class="section">
+        <div class="contact-panel">
+          <div>
+            <p class="eyebrow">Praktikum ab März 2027</p>
+            <h2>Let's create <em>together.</em></h2>
+            <p>
+              Ich freue mich auf spannende Aufgaben, neue Perspektiven und die
+              Möglichkeit, Teil Ihres Teams zu werden.
+            </p>
+          </div>
+          <div class="actions">
+            <a class="button" href="mailto:layannayef@hotmail.com"
+              >E-Mail schreiben</a
+            ><a
+              class="button secondary"
+              href="https://github.com/naiflayan273"
+              target="_blank"
+              rel="noopener"
+              >GitHub ansehen</a
+            >
+          </div>
+        </div>
+      </section>
+      <footer class="site-footer">
+        <span>© 2026 Layan Naif · Media Engineering · Nürnberg</span
+        ><a href="index.html#projekte">Alle Projekte</a>
+      </footer>
+    </main>
+    <script src="main.js"></script>
+    <script src="programmieren.js"></script>
+    <script type="text/python">
+      from browser import document, window
+      import json
+      import random
+
+      editor = document["python-editor"]
+      status = document["python-status"]
+      initial = editor.value
+      palettes = {
+          "rose": ["#db649c", "#ee91b9", "#f7b3d0", "#b94f8c", "#ef77b9"],
+          "lavender": ["#a38cdb", "#c5a5e6", "#d9bcee", "#9973c9", "#f5b5da"],
+          "peach": ["#eb9b89", "#f6b49b", "#f8cdb7", "#e08494", "#f4becc"]
+      }
+
+      def run(event=None):
+          try:
+              count = max(1, min(40, int(document["flower-count"].value)))
+              seed = int(document["flower-seed"].value)
+              palette = palettes[document["flower-palette"].value]
+              scope = {"count": count, "seed": seed, "palette": palette}
+              exec(editor.value, scope)
+              result = scope["result"]
+              actual = window.renderGarden(json.dumps(result))
+              status.textContent = str(actual) + " Blumen erzeugt · Python erfolgreich ausgeführt."
+              status.classList.remove("error")
+          except Exception as error:
+              status.textContent = "Python-Fehler: " + str(error)
+              status.classList.add("error")
+
+      def reset(event):
+          editor.value = initial
+          run()
+
+      document["python-run"].bind("click", run)
+      document["python-reset"].bind("click", reset)
+      run()
+    </script>
+  </body>
+</html>
